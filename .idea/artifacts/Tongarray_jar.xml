@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Tongarray:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Tongarray_jar</output-path>
+    <root id="archive" name="Tongarray.jar">
+      <element id="module-output" name="Tongarray" />
+    </root>
+  </artifact>
+</component>
